@@ -1,0 +1,285 @@
+/* ========================================
+   병원예약앱 온보딩 스타일
+   ======================================== */
+
+/* CSS 변수 정의 */
+:root {
+    --ob-yellow: #F5D442;
+    --ob-yellow-light: #FFF9E6;
+    --ob-bg: #FDF8E8;
+    --ob-text-dark: #222222;
+    --ob-text-gray: #888888;
+    --ob-pink: #F8E1E8;
+    --ob-purple: #E8E1F0;
+    --ob-blue: #D6EAF8;
+    --ob-dot-gray: #D9D9D9;
+}
+
+/* 기본 리셋 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+    background: var(--dd-bg);
+    color: var(--ob-text-dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ========== 온보딩 컨테이너 ========== */
+.onboarding {
+    position: relative;
+    width: 100%;
+    max-width: 390px;
+    height: 100%;
+    margin: 0 auto;
+    background: var(--ob-bg);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+}
+
+/* ========== 건너뛰기 버튼 ========== */
+.onboarding__skip {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    background: none;
+    border: none;
+    font-size: 14px;
+    color: var(--ob-text-gray);
+    cursor: pointer;
+    z-index: 10;
+    padding: 8px;
+}
+
+/* ========== 슬라이드 뷰포트 ========== */
+.onboarding__viewport {
+    flex: 1;
+    overflow: hidden;
+    touch-action: pan-y;
+}
+
+.onboarding__track {
+    display: flex;
+    height: 100%;
+    transition: transform 0.4s ease;
+    will-change: transform;
+}
+
+.onboarding__slide {
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.onboarding__content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 24px 20px;
+    width: 100%;
+}
+
+/* ========== 일러스트 영역 ========== */
+.onboarding__illust {
+    position: relative;
+    width: 240px;
+    height: 240px;
+    margin-bottom: 40px;
+}
+
+.onboarding__illust-main {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    overflow: hidden;
+}
+
+.onboarding__illust-main--pink {
+    background: var(--ob-pink);
+}
+
+.onboarding__illust-main--purple {
+    background: var(--ob-purple);
+}
+
+.onboarding__illust-main--blue {
+    background: var(--ob-blue);
+}
+
+.onboarding__illust-main img {
+    width: 140px;
+    height: 140px;
+    object-fit: contain;
+}
+
+/* 아이콘 스타일 */
+.onboarding__icon {
+    position: absolute;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    background: var(--ob-yellow);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.onboarding__icon--star {
+    top: 0;
+    right: 10px;
+}
+
+.onboarding__icon--heart {
+    bottom: 20px;
+    right: 0;
+    width: 44px;
+    height: 44px;
+    background: #FCE4EC;
+}
+
+.onboarding__icon--bell {
+    top: 0;
+    right: 20px;
+}
+
+.onboarding__icon--pin {
+    top: 0;
+    right: 20px;
+}
+
+/* ========== 텍스트 영역 ========== */
+.onboarding__text {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.onboarding__title {
+    font-size: 26px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin-bottom: 16px;
+    color: var(--ob-text-dark);
+}
+
+.onboarding__title-bold {
+    font-weight: 700;
+}
+
+.onboarding__desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* ========== 도트 인디케이터 ========== */
+.onboarding__indicators {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 20px 0;
+}
+
+.onboarding__dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--ob-dot-gray);
+    transition: all 0.3s ease;
+}
+
+.onboarding__dot--active {
+    width: 24px;
+    border-radius: 10px;
+    background: var(--ob-yellow);
+}
+
+/* ========== 하단 CTA 버튼 ========== */
+.onboarding__btn {
+    margin: 0 24px 40px;
+    height: 56px;
+    background: var(--ob-yellow);
+    border: none;
+    border-radius: 16px;
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--ob-text-dark);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.onboarding__btn:active {
+    transform: scale(0.98);
+}
+
+/* ========== 반응형 ========== */
+@media screen and (max-height: 700px) {
+    .onboarding__content {
+        padding-top: 40px;
+    }
+    
+    .onboarding__illust {
+        width: 200px;
+        height: 200px;
+        margin-bottom: 30px;
+    }
+    
+    .onboarding__illust-main {
+        width: 160px;
+        height: 160px;
+    }
+    
+    .onboarding__illust-main img {
+        width: 110px;
+        height: 110px;
+    }
+    
+    .onboarding__icon {
+        width: 44px;
+        height: 44px;
+    }
+    
+    .onboarding__icon--heart {
+        width: 36px;
+        height: 36px;
+    }
+    
+    .onboarding__title {
+        font-size: 22px;
+    }
+    
+    .onboarding__btn {
+        height: 50px;
+        margin-bottom: 30px;
+    }
+}
+
+@media screen and (max-width: 360px) {
+    .onboarding__title {
+        font-size: 24px;
+    }
+    
+    .onboarding__desc {
+        font-size: 13px;
+    }
+}

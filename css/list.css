@@ -1,0 +1,410 @@
+/* ========================================
+   똑닥 독감 예방접종 리스트 스타일
+   ======================================== */
+
+/* CSS 변수 정의 */
+:root {
+    --list-yellow: #FFD43A;
+    --list-blue: #4A90D9;
+    --list-blue-light: #E3F2FD;
+    --list-sky: #B8E0F7;
+    --list-bg: #F5F5F5;
+    --list-bg-white: #FFFFFF;
+    --list-text-dark: #222222;
+    --list-text-gray: #666666;
+    --list-text-light: #999999;
+    --list-border: #EEEEEE;
+    --list-notice-bg: #F8F8F8;
+}
+
+/* 기본 리셋 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+    background: var(--list-bg);
+    color: var(--list-text-dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ========== 리스트 컨테이너 ========== */
+.list {
+    max-width: 390px;
+    margin: 0 auto;
+    background: #FFF8EE;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ========== A. 상단 앱바 ========== */
+.list-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.list-header__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 50px;
+    padding: 0 16px;
+}
+
+.list-header__logo {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.list-header__logo-icon {
+    color: var(--list-yellow);
+    font-size: 16px;
+}
+
+.list-header__logo-text {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--list-text-dark);
+}
+
+.list-header__icons {
+    display: flex;
+    gap: 4px;
+}
+
+.list-header__icon {
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    color: var(--list-text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.list-header__title-row {
+    display: flex;
+    align-items: center;
+    height: 44px;
+    padding: 0 8px;
+    border-bottom: 1px solid var(--list-border);
+}
+
+.list-header__back {
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    color: var(--list-text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.list-header__page-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--list-text-dark);
+}
+
+/* ========== B. 상단 프로모션 배너 ========== */
+.list-banner {
+    margin-top: 16px;
+}
+
+.list-banner__content {
+    background: linear-gradient(135deg, #D6EEF8 0%, #E8F4FC 100%);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+}
+
+.list-banner__text {
+    flex: 1;
+}
+
+.list-banner__year {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--list-text-dark);
+    margin-bottom: 4px;
+}
+
+.list-banner__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--list-text-dark);
+    margin-bottom: 6px;
+}
+
+.list-banner__desc {
+    font-size: 13px;
+    color: var(--list-text-gray);
+}
+
+.list-banner__illust {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+}
+
+.list-banner__illust img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* ========== C. 위치/필터 바 ========== */
+.list-location {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 16px;
+    background: var(--list-bg-white);
+    margin-bottom: 20px ;
+    border-radius: 0 0 12px 12px;
+}
+
+.list-location__left {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 14px;
+    color: var(--list-text-dark);
+}
+
+.list-location__left svg {
+    color: var(--list-text-gray);
+}
+
+.list-location__change {
+    display: flex;
+    align-items: center;
+    gap: 2px;
+    background: none;
+    border: none;
+    font-size: 14px;
+    color: var(--list-text-gray);
+    cursor: pointer;
+    padding: 4px;
+}
+
+/* ========== D. 병원 리스트 카드 ========== */
+.list-cards {
+    padding: 0 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.list-card {
+    background: var(--list-bg-white);
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.list-card__header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.list-card__name {
+    font-size: 17px;
+    font-weight: 700;
+    color: var(--list-text-dark);
+}
+
+.list-card__badge {
+    display: inline-block;
+    padding: 4px 10px;
+    background: var(--list-blue-light);
+    color: var(--list-blue);
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 12px;
+}
+
+.list-card__info {
+    margin-bottom: 16px;
+}
+
+.list-card__status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+}
+
+.list-card__open {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--list-blue);
+}
+
+.list-card__time {
+    font-size: 13px;
+    color: var(--list-text-gray);
+}
+
+.list-card__meta {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 8px;
+}
+
+.list-card__distance,
+.list-card__wait {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    font-size: 13px;
+    color: var(--list-text-gray);
+}
+
+.list-card__distance svg,
+.list-card__wait svg {
+    color: var(--list-text-light);
+}
+
+.list-card__address {
+    font-size: 13px;
+    color: var(--list-text-light);
+}
+
+.list-card__btn {
+    width: 100%;
+    height: 48px;
+    background: var(--list-yellow);
+    border: none;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--list-text-dark);
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.list-card__btn:active {
+    transform: scale(0.98);
+}
+
+/* ========== E. 접종 대상 안내 박스 ========== */
+.list-notice {
+    margin: 24px 16px;
+    background: linear-gradient(135deg, #D6EEF8 0%, #E8F4FC 100%);
+    border-radius: 16px;
+    padding: 20px;
+}
+
+.list-notice__header {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+.list-notice__icon {
+    font-size: 18px;
+}
+
+.list-notice__title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--list-text-dark);
+}
+
+.list-notice__list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.list-notice__list li {
+    position: relative;
+    padding-left: 16px;
+    font-size: 14px;
+    color: var(--list-text-dark);
+    line-height: 1.8;
+}
+
+.list-notice__list li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--list-text-gray);
+}
+
+.list-notice__sub {
+    font-size: 12px;
+    color: var(--list-text-light);
+}
+
+/* ========== 하단 스페이서 ========== */
+.list-spacer {
+    height: 90px;
+}
+
+/* ========== F. 하단 탭바 ========== */
+.list-tabbar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 390px;
+    height: 70px;
+    background: var(--list-bg-white);
+    border-top: 1px solid var(--list-border);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: env(safe-area-inset-bottom);
+    z-index: 100;
+}
+
+.list-tabbar__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    color: var(--list-text-light);
+    font-size: 11px;
+    padding: 8px 16px;
+}
+
+.list-tabbar__item--active {
+    color: var(--list-yellow);
+}
+
+.list-tabbar__item--active svg {
+    fill: var(--list-yellow);
+    stroke: var(--list-yellow);
+}
+
+/* ========== 반응형 ========== */
+@media screen and (max-width: 360px) {
+    .list-banner__title {
+        font-size: 16px;
+    }
+    
+    .list-card__name {
+        font-size: 15px;
+    }
+    
+    .list-card__meta {
+        gap: 12px;
+    }
+}

@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>똑닥 - 독감 예방 접종 정보</title>
+    <link rel="stylesheet" href="css/list.css">
+</head>
+<body>
+    <main class="list">
+        <!-- ========== A. 상단 앱바 ========== -->
+        <header class="list-header">
+            <div class="list-header__top">
+                <div class="list-header__logo">
+                    <a href="home.html"><img src="images/logo.png" alt="logo"></a>
+                </div>
+                <div class="list-header__icons">
+                    <button class="list-header__icon" aria-label="검색">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                            <path d="M16 16L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </button>
+                    <button class="list-header__icon" aria-label="찜">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M12 21C12 21 3 13.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 11.91 3.81 13 5.09C14.09 3.81 15.76 3 17.5 3C20.58 3 23 5.42 23 8.5C23 13.5 14 21 14 21" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                    <button class="list-header__icon" aria-label="알림">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M18 8C18 6.4 17.4 4.9 16.2 3.8C15.1 2.6 13.6 2 12 2C10.4 2 8.9 2.6 7.8 3.8C6.6 4.9 6 6.4 6 8C6 15 3 17 3 17H21C21 17 18 15 18 8Z" stroke="currentColor" stroke-width="2"/>
+                            <path d="M13.7 21C13.5 21.3 13.3 21.6 13 21.7C12.7 21.9 12.4 22 12 22C11.6 22 11.3 21.9 11 21.7C10.7 21.6 10.4 21.3 10.3 21" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="list-header__title-row">
+                <button class="list-header__back" aria-label="뒤로가기">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </button>
+                <h1 class="list-header__page-title">독감 예방 접종 정보</h1>
+            </div>
+        </header>
+
+        <!-- ========== B. 상단 프로모션 배너 ========== -->
+        <section class="list-banner">
+            <div class="list-banner__content">
+                <div class="list-banner__text">
+                    <p class="list-banner__year">2025~2026</p>
+                    <h2 class="list-banner__title">독감 예방접종 시즌</h2>
+                    <p class="list-banner__desc">만 65 이상, 어린이 무료 접종</p>
+                </div>
+                <div class="list-banner__illust">
+                    <!-- 여기 파일명 교체: images/flu_syringe.png -->
+                    <img src="images/syringe (1).png" alt="주사기 일러스트">
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== C. 위치/필터 바 ========== -->
+        <div class="list-location">
+            <div class="list-location__left">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2Z"/>
+                    <circle cx="12" cy="9" r="2.5"/>
+                </svg>
+                <span>우리집 근처</span>
+            </div>
+            <button class="list-location__change" id="changeLocation">
+                <span>변경</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                    <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2"/>
+                </svg>
+            </button>
+        </div>
+
+        <!-- ========== D. 병원 리스트 카드 ========== -->
+        <div class="list-cards">
+            <!-- 병원 카드 1 -->
+            <article class="list-card">
+                <div class="list-card__header">
+                    <h3 class="list-card__name">서울내과의원</h3>
+                    <span class="list-card__badge">접종가능</span>
+                </div>
+                <div class="list-card__info">
+                    <div class="list-card__status">
+                        <span class="list-card__open">진료중</span>
+                        <span class="list-card__time">18:00 진료 종료</span>
+                    </div>
+                    <div class="list-card__meta">
+                        <span class="list-card__distance">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            250m
+                        </span>
+                        <span class="list-card__wait">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21V19C17 17.9 16.6 16.9 15.8 16.2C15.1 15.4 14.1 15 13 15H5C3.9 15 2.9 15.4 2.2 16.2C1.4 16.9 1 17.9 1 19V21"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21V19C23 18.1 22.7 17.3 22.2 16.6C21.7 16 21 15.5 20.1 15.2"/>
+                                <path d="M16 3.1C16.9 3.4 17.6 4 18.1 4.6C18.6 5.3 18.9 6.1 18.9 7C18.9 7.9 18.6 8.7 18.1 9.4C17.6 10 16.9 10.6 16 10.9"/>
+                            </svg>
+                            대기 6명
+                        </span>
+                    </div>
+                    <p class="list-card__address">서울시 강남구 테헤란로 123</p>
+                </div>
+                <button class="list-card__btn" data-hospital="서울내과의원">예약하기</button>
+            </article>
+
+            <!-- 병원 카드 2 -->
+            <article class="list-card">
+                <div class="list-card__header">
+                    <h3 class="list-card__name">삼성드림이비인후과</h3>
+                    <span class="list-card__badge">접종가능</span>
+                </div>
+                <div class="list-card__info">
+                    <div class="list-card__status">
+                        <span class="list-card__open">진료중</span>
+                        <span class="list-card__time">18:30 진료 종료</span>
+                    </div>
+                    <div class="list-card__meta">
+                        <span class="list-card__distance">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            1.2km
+                        </span>
+                        <span class="list-card__wait">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21V19C17 17.9 16.6 16.9 15.8 16.2C15.1 15.4 14.1 15 13 15H5C3.9 15 2.9 15.4 2.2 16.2C1.4 16.9 1 17.9 1 19V21"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21V19C23 18.1 22.7 17.3 22.2 16.6C21.7 16 21 15.5 20.1 15.2"/>
+                                <path d="M16 3.1C16.9 3.4 17.6 4 18.1 4.6C18.6 5.3 18.9 6.1 18.9 7C18.9 7.9 18.6 8.7 18.1 9.4C17.6 10 16.9 10.6 16 10.9"/>
+                            </svg>
+                            대기 10명
+                        </span>
+                    </div>
+                    <p class="list-card__address">서울시 강남구 강남대로 372</p>
+                </div>
+                <button class="list-card__btn" data-hospital="삼성드림이비인후과">예약하기</button>
+            </article>
+
+            <!-- 병원 카드 3 -->
+            <article class="list-card">
+                <div class="list-card__header">
+                    <h3 class="list-card__name">뉴연세이비인후과의원</h3>
+                    <span class="list-card__badge">접종가능</span>
+                </div>
+                <div class="list-card__info">
+                    <div class="list-card__status">
+                        <span class="list-card__open">진료중</span>
+                        <span class="list-card__time">19:00 진료 종료</span>
+                    </div>
+                    <div class="list-card__meta">
+                        <span class="list-card__distance">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                            1.7km
+                        </span>
+                        <span class="list-card__wait">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21V19C17 17.9 16.6 16.9 15.8 16.2C15.1 15.4 14.1 15 13 15H5C3.9 15 2.9 15.4 2.2 16.2C1.4 16.9 1 17.9 1 19V21"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21V19C23 18.1 22.7 17.3 22.2 16.6C21.7 16 21 15.5 20.1 15.2"/>
+                                <path d="M16 3.1C16.9 3.4 17.6 4 18.1 4.6C18.6 5.3 18.9 6.1 18.9 7C18.9 7.9 18.6 8.7 18.1 9.4C17.6 10 16.9 10.6 16 10.9"/>
+                            </svg>
+                            대기 5명
+                        </span>
+                    </div>
+                    <p class="list-card__address">서울시 강남구 강남대로 338 2층</p>
+                </div>
+                <a href="detail.html">
+                    <button class="list-card__btn" data-hospital="뉴연세이비인후과의원">예약하기</button>
+                </a>
+            </article>
+        </div>
+
+        <!-- ========== E. 접종 대상 안내 박스 ========== -->
+        <section class="list-notice">
+            <div class="list-notice__header">
+                <span class="list-notice__icon">💉</span>
+                <h3 class="list-notice__title">접종 대상 안내</h3>
+            </div>
+            <ul class="list-notice__list">
+                <li>만 65세 이상 무료 접종(신분증 지참)</li>
+                <li>생후 6개월~13세 어린이 무료접종</li>
+                <li>임산부 무료 접종</li>
+                <li>일반 성인 유료 접종 <span class="list-notice__sub">(병원별 상이)</span></li>
+            </ul>
+        </section>
+
+        <!-- 하단 탭바 스페이서 -->
+        <div class="list-spacer"></div>
+    </main>
+
+    <!-- ========== F. 하단 탭바 ========== -->
+    <nav class="list-tabbar">
+        <a href="home.html" class="list-tabbar__item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M3 9L12 2L21 9V20C21 21.1 20.1 22 19 22H5C3.9 22 3 21.1 3 20V9Z"/>
+                <path d="M9 22V12H15V22"/>
+            </svg>
+            <span>홈</span>
+        </a>
+        <a href="#" class="list-tabbar__item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <path d="M16 2V6M8 2V6M3 10H21"/>
+            </svg>
+            <span>예약</span>
+        </a>
+        <a href="#" class="list-tabbar__item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <path d="M3 9H21M9 21V9"/>
+            </svg>
+            <span>진료내역</span>
+        </a>
+        <a href="#" class="list-tabbar__item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21V19C20 17.9 19.6 16.9 18.8 16.2C18.1 15.4 17.1 15 16 15H8C6.9 15 5.9 15.4 5.2 16.2C4.4 16.9 4 17.9 4 19V21"/>
+                <circle cx="12" cy="7" r="4"/>
+            </svg>
+            <span>마이</span>
+        </a>
+    </nav>
+
+    <script src="js/list.js"></script>
+</body>
+</html>

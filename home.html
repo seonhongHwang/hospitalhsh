@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>똑닥 - 홈</title>
+    <link rel="stylesheet" href="css/home.css">
+</head>
+<body>
+    <main class="home">
+        <!-- ========== A. 상단 앱바 ========== -->
+        <header class="home-header">
+            <div class="home-header__logo">
+                <a href="home.html"><img src="images/logo.png" alt="logo"></a>
+            </div>
+            <div class="home-header__icons">
+                <button class="home-header__icon" aria-label="검색">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                        <path d="M16 16L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+                <button class="home-header__icon" aria-label="찜">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M12 21C12 21 3 13.5 3 8.5C3 5.42 5.42 3 8.5 3C10.24 3 11.91 3.81 13 5.09C14.09 3.81 15.76 3 17.5 3C20.58 3 23 5.42 23 8.5C23 13.5 14 21 14 21" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </button>
+                <button class="home-header__icon" aria-label="알림">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M18 8C18 6.4 17.4 4.9 16.2 3.8C15.1 2.6 13.6 2 12 2C10.4 2 8.9 2.6 7.8 3.8C6.6 4.9 6 6.4 6 8C6 15 3 17 3 17H21C21 17 18 15 18 8Z" stroke="currentColor" stroke-width="2"/>
+                        <path d="M13.7 21C13.5 21.3 13.3 21.6 13 21.7C12.7 21.9 12.4 22 12 22C11.6 22 11.3 21.9 11 21.7C10.7 21.6 10.4 21.3 10.3 21" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                </button>
+            </div>
+        </header>
+
+        <!-- ========== B. 히어로 카드 ========== -->
+        <section class="home-hero">
+            <div class="home-hero__content">
+                <div class="home-hero__location">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 2C8.13 2 5 5.13 5 9C5 14.25 12 22 12 22C12 22 19 14.25 19 9C19 5.13 15.87 2 12 2ZM12 11.5C10.62 11.5 9.5 10.38 9.5 9C9.5 7.62 10.62 6.5 12 6.5C13.38 6.5 14.5 7.62 14.5 9C14.5 10.38 13.38 11.5 12 11.5Z"/>
+                    </svg>
+                    <span>우리집</span>
+                </div>
+                <div class="home-hero__text">
+                    <h2 class="home-hero__title">선홍님, 오늘도 건강한 하루 되세요!</h2>
+                    <p class="home-hero__subtitle">내 담당 병원이 궁금하신가요?</p>
+                </div>
+                <div class="home-hero__illust">
+                    <!-- 여기 파일명 교체: images/home_doctors.png -->
+                    <img src="images/home1.png" alt="의사 일러스트">
+                </div>
+            </div>
+            <!-- 검색바 -->
+            <div class="home-hero__search">
+                <input type="text" class="home-hero__search-input" placeholder="주변 병원 탐색하기">
+                <button class="home-hero__search-btn" aria-label="검색">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                        <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2"/>
+                        <path d="M16 16L21 21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- ========== C. 빠른 필터 칩 ========== -->
+        <div class="home-chips">
+            <button class="home-chip">
+                <span class="home-chip__icon">🏥</span>
+                <span class="home-chip__text">진료 중</span>
+            </button>
+            <button class="home-chip">
+                <span class="home-chip__icon">🅾️</span>
+                <span class="home-chip__text">토요일진료</span>
+            </button>
+            <button class="home-chip">
+                <span class="home-chip__icon">🌙</span>
+                <span class="home-chip__text">야간진료</span>
+            </button>
+        </div>
+
+        <!-- ========== D. 프로모션 배너 ========== -->
+        <section class="home-banner">
+            <div class="home-banner__content">
+                <div class="home-banner__illust">
+                    <!-- 여기 파일명 교체: images/home_flu_illust.png -->
+                    <img src="images/home2.png" alt="독감 일러스트">
+                </div>
+                <div class="home-banner__text">
+                    <span class="home-banner__tag">성인 · 소아 백신</span>
+                    <h3 class="home-banner__title">독감 예방 접종</h3>
+                    <p class="home-banner__desc">대기 없이 예약으로 편리하게<br>이용하세요!</p>
+                </div>
+                <a href="list.html">
+                    <button class="home-banner__btn">예약하기</button>
+                </a>
+            </div>
+        </section>
+
+        <!-- ========== E. 탭 메뉴 ========== -->
+        <nav class="home-tabs">
+            <button class="home-tabs__btn home-tabs__btn--active" data-tab="reservation">미리접수·예약</button>
+            <button class="home-tabs__btn" data-tab="telemedicine">비대면 진료</button>
+            <div class="home-tabs__indicator" id="tabIndicator"></div>
+        </nav>
+
+        <!-- ========== F. 진료과 그리드 ========== -->
+        <div class="home-tab-content">
+            <div class="home-tab-panel home-tab-panel--active" id="tab-reservation">
+                <div class="home-departments">
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--ent">
+                            <!-- 여기 파일명 교체: images/icon_ent.png -->
+                            <img src="images/card1.png" alt="이비인후과">
+                        </div>
+                        <span class="home-dept__name">이비인후과</span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--internal">
+                            <!-- 여기 파일명 교체: images/icon_internal.png -->
+                            <img src="images/card2.png" alt="내과">
+                        </div>
+                        <span class="home-dept__name">내과</span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--pediatric">
+                            <!-- 여기 파일명 교체: images/icon_pediatric.png -->
+                            <img src="images/card3.png" alt="소아과">
+                        </div>
+                        <span class="home-dept__name">소아과</span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--family">
+                            <!-- 여기 파일명 교체: images/icon_family.png -->
+                            <img src="images/card4.png" alt="가정의학과">
+                        </div>
+                        <span class="home-dept__name">가정의학과</span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--eye">
+                            <!-- 여기 파일명 교체: images/icon_eye.png -->
+                            <img src="images/card5.png" alt="안과">
+                        </div>
+                        <span class="home-dept__name">안과</span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--pain">
+                            <!-- 여기 파일명 교체: images/icon_pain.png -->
+                            <img src="images/card6.png" alt="통증의학과">
+                        </div>
+                        <span class="home-dept__name">통증의학과</span>
+                    </a>
+                </div>
+            </div>
+            <div class="home-tab-panel" id="tab-telemedicine">
+                <div class="home-departments">
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--ent">
+                            <!-- 여기 파일명 교체: images/icon_ent.png -->
+                            <img src="images/card1-1.png" alt="이비인후과">
+                        </div>
+                        <span class="home-dept__name">감기 · 비염 </span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--internal">
+                            <!-- 여기 파일명 교체: images/icon_internal.png -->
+                            <img src="images/card1-2.png" alt="내과">
+                        </div>
+                        <span class="home-dept__name">탈모약</span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--pediatric">
+                            <!-- 여기 파일명 교체: images/icon_pediatric.png -->
+                            <img src="images/card1-3.png" alt="소아과">
+                        </div>
+                        <span class="home-dept__name">여드름</span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--family">
+                            <!-- 여기 파일명 교체: images/icon_family.png -->
+                            <img src="images/card2.png" alt="가정의학과">
+                        </div>
+                        <span class="home-dept__name">소화기</span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--eye">
+                            <!-- 여기 파일명 교체: images/icon_eye.png -->
+                            <img src="images/card1-5.png" alt="안과">
+                        </div>
+                        <span class="home-dept__name">혈압 · 당뇨</span>
+                    </a>
+                    <a href="#" class="home-dept">
+                        <div class="home-dept__icon home-dept__icon--pain">
+                            <!-- 여기 파일명 교체: images/icon_pain.png -->
+                            <img src="images/card3.png" alt="통증의학과">
+                        </div>
+                        <span class="home-dept__name">통증의학과</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- ========== G. 추천 카드 ========== -->
+        <section class="home-recommend">
+            <div class="home-recommend__content">
+                <div class="home-recommend__text">
+                    <h3 class="home-recommend__title">똑닥러들 추천</h3>
+                    <p class="home-recommend__desc">2025년 후기 좋은 병원 TOP 100</p>
+                </div>
+                <div class="home-recommend__illust">
+                    <!-- 여기 파일명 교체: images/home_top100.png -->
+                    <img src="images/2025.png" alt="TOP100 일러스트">
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== H. 다양한 서비스 ========== -->
+        <section class="home-services">
+            <h3 class="home-services__title">다양한 서비스</h3>
+            <div class="home-services__grid">
+                <div class="home-service-card">
+                    <div class="home-service-card__icon">
+                        <img src="images/Clock.svg" alt="clock">
+                    </div>
+                    <h4 class="home-service-card__title">실시간 대기</h4>
+                    <p class="home-service-card__desc">가까운 병원 <strong>대기시간</strong>을<br>빠르게 <strong>확인</strong>하세요 !</p>
+                </div>
+                <div class="home-service-card">
+                    <div class="home-service-card__icon">
+                        <img src="images/Best Seller.svg" alt="best">
+                    </div>
+                    <h4 class="home-service-card__title">근처 인기 병원</h4>
+                    <p class="home-service-card__desc">이번 주 예약 <span class="home-service-card__highlight">TOP</span><br>병원에서 진료받으세요!</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 하단 탭바 스페이서 -->
+        <div class="home-spacer"></div>
+    </main>
+
+    <!-- ========== I. 하단 탭바 ========== -->
+    <nav class="home-tabbar">
+        <a href="#" class="home-tabbar__item home-tabbar__item--active">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M3 9L12 2L21 9V20C21 21.1 20.1 22 19 22H5C3.9 22 3 21.1 3 20V9Z"/>
+                <path d="M9 22V12H15V22" fill="white"/>
+            </svg>
+            <span>홈</span>
+        </a>
+        <a href="#" class="home-tabbar__item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="4" width="18" height="18" rx="2"/>
+                <path d="M16 2V6M8 2V6M3 10H21"/>
+            </svg>
+            <span>예약</span>
+        </a>
+        <a href="#" class="home-tabbar__item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <path d="M3 9H21M9 21V9"/>
+            </svg>
+            <span>진료내역</span>
+        </a>
+        <a href="#" class="home-tabbar__item">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M20 21V19C20 17.9 19.6 16.9 18.8 16.2C18.1 15.4 17.1 15 16 15H8C6.9 15 5.9 15.4 5.2 16.2C4.4 16.9 4 17.9 4 19V21"/>
+                <circle cx="12" cy="7" r="4"/>
+            </svg>
+            <span>마이</span>
+        </a>
+    </nav>
+
+    <script src="js/home.js"></script>
+</body>
+</html>

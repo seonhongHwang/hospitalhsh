@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>병원예약앱 온보딩</title>
+    <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+    <main class="onboarding">
+        <!-- 건너뛰기 버튼 -->
+        <button class="onboarding__skip" id="skipBtn">건너뛰기</button>
+
+        <!-- 슬라이드 뷰포트 -->
+        <div class="onboarding__viewport">
+            <div class="onboarding__track" id="onboardingTrack">
+                
+                <!-- ========== 1페이지: 시작하기 ========== -->
+                <section class="onboarding__slide">
+                    <div class="onboarding__content">
+                        <!-- 일러스트 영역 -->
+                        <div class="onboarding__illust">
+                            <!-- 우측 상단 아이콘: 별 -->
+                            <div class="onboarding__icon onboarding__icon--star">
+                                <!-- 여기 파일명 교체: images/icon_star.png -->
+                                <img src="images/Container (3).png" alt="">
+                            </div>
+                            <!-- 우측 하단 아이콘: 하트 -->
+                            <div class="onboarding__icon onboarding__icon--heart">
+                                <!-- 여기 파일명 교체: images/icon_heart.png -->
+                                <img src="images/Container (4).png" alt="44">
+                            </div>
+                            <!-- 메인 일러스트 -->
+                            <div class="onboarding__illust-main onboarding__illust-main--pink">
+                                <!-- 여기 파일명 교체: images/onboarding_01_illust.png -->
+                                <img src="images/on1.png" alt="온보딩 일러스트 1">
+                            </div>
+                        </div>
+
+                        <!-- 텍스트 영역 -->
+                        <div class="onboarding__text">
+                            <h2 class="onboarding__title">
+                                <span class="onboarding__title-bold">예약·리뷰</span> 기반<br>
+                                <span class="onboarding__title-bold">병원 추천</span> 서비스
+                            </h2>
+                            <p class="onboarding__desc">
+                                실사용자 리뷰를 바탕으로 신뢰할 수 있는<br>
+                                병원을 안내해드려요.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ========== 2페이지: 다음 ========== -->
+                <section class="onboarding__slide">
+                    <div class="onboarding__content">
+                        <!-- 일러스트 영역 -->
+                        <div class="onboarding__illust">
+                            <!-- 우측 상단 아이콘: 벨 -->
+                            <div class="onboarding__icon onboarding__icon--bell">
+                                <!-- 여기 파일명 교체: images/icon_bell.png -->
+                                <img src="images/Container (2).png" alt="">
+                            </div>
+                            <!-- 메인 일러스트 -->
+                            <div class="onboarding__illust-main onboarding__illust-main--purple">
+                                <!-- 여기 파일명 교체: images/onboarding_02_illust.png -->
+                                <img src="images/on2.png" alt="온보딩 일러스트 2">
+                            </div>
+                        </div>
+
+                        <!-- 텍스트 영역 -->
+                        <div class="onboarding__text">
+                            <h2 class="onboarding__title">
+                                실시간 대기 현황을<br>
+                                <span class="onboarding__title-bold">한눈에</span>
+                            </h2>
+                            <p class="onboarding__desc">
+                                내 주변 병원의 대기 시간과 접수 가능 여부를<br>
+                                즉시 확인해요.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ========== 3페이지: 다음 ========== -->
+                <section class="onboarding__slide">
+                    <div class="onboarding__content">
+                        <!-- 일러스트 영역 -->
+                        <div class="onboarding__illust">
+                            <!-- 우측 상단 아이콘: 핀/마커 -->
+                            <div class="onboarding__icon onboarding__icon--pin">
+                                <!-- 여기 파일명 교체: images/icon_pin.png -->
+                                <img src="images/Container (1).png" alt="33">
+                            </div>
+                            <!-- 메인 일러스트 -->
+                            <div class="onboarding__illust-main onboarding__illust-main--blue">
+                                <!-- 여기 파일명 교체: images/onboarding_03_illust.png -->
+                                <img src="images/on3.png" alt="온보딩 일러스트 3">
+                            </div>
+                        </div>
+
+                        <!-- 텍스트 영역 -->
+                        <div class="onboarding__text">
+                            <h2 class="onboarding__title">
+                                <span class="onboarding__title-bold">빠르고 간편</span>하게<br>
+                                병원을 <span class="onboarding__title-bold">예약</span>하세요
+                            </h2>
+                            <p class="onboarding__desc">
+                                대기 걱정 없이 편리하게 진료 준비를<br>
+                                시작할 수 있어요.
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+
+        <!-- 도트 인디케이터 -->
+        <div class="onboarding__indicators">
+            <span class="onboarding__dot onboarding__dot--active" data-index="0"></span>
+            <span class="onboarding__dot" data-index="1"></span>
+            <span class="onboarding__dot" data-index="2"></span>
+        </div>
+
+        <!-- 하단 CTA 버튼 -->
+        <button class="onboarding__btn" id="nextBtn">다음</button>
+    </main>
+
+    <script src="js/index.js"></script>
+</body>
+</html>

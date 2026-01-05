@@ -1,0 +1,554 @@
+/* ========================================
+   똑닥 병원예약앱 홈화면 스타일
+   ======================================== */
+
+/* CSS 변수 정의 */
+:root {
+    --dd-yellow: #FFD43A;
+    --dd-yellow-light: #FFF8E1;
+    --dd-navy: #3D4A5C;
+    --dd-navy-dark: #2C3E50;
+    --dd-bg: #F5F5F5;
+    --dd-bg-white: #FFFFFF;
+    --dd-text-dark: #222222;
+    --dd-text-gray: #666666;
+    --dd-text-light: #999999;
+    --dd-border: #EEEEEE;
+    --dd-red: #E53935;
+}
+
+/* 기본 리셋 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+    background: var(--dd-bg);
+    color: var(--dd-text-dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* ========== 홈 컨테이너 ========== */
+.home {
+    max-width: 390px;
+    margin: 0 auto;
+    background: #FFF8EE;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ========== A. 상단 앱바 ========== */
+.home-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 56px;
+    padding: 0 16px;
+    background: #FFF8EE;
+}
+
+.home-header__logo {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.home-header__logo-icon {
+    color: var(--dd-yellow);
+    font-size: 18px;
+}
+
+.home-header__logo-text {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dd-text-dark);
+}
+
+.home-header__icons {
+    display: flex;
+    gap: 8px;
+}
+
+.home-header__icon {
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    color: var(--dd-text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.home-hero {
+    margin: 0 16px 16px;
+    background: linear-gradient(135deg, var(--dd-navy) 0%, var(--dd-navy-dark) 100%);
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-hero__content {
+    position: relative;
+    z-index: 1;
+}
+
+.home-hero__location {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: rgba(255, 255, 255, 0.8);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.home-hero__text {
+    margin-bottom: 20px;
+}
+
+.home-hero__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: #FFFFFF;
+    line-height: 1.4;
+    margin-bottom: 6px;
+}
+
+.home-hero__subtitle {
+    font-size: 13px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+.home-hero__illust {
+    position: absolute;
+    right: 5px;
+    top: 0;
+    width: 100px;
+    height: 100px;
+}
+
+.home-hero__illust img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* 검색바 */
+.home-hero__search {
+    display: flex;
+    align-items: center;
+    background: var(--dd-bg-white);
+    border-radius: 12px;
+    padding: 0 12px;
+    height: 48px;
+    margin-top: 16px;
+}
+
+.home-hero__search-input {
+    flex: 1;
+    border: none;
+    background: none;
+    font-size: 14px;
+    color: var(--dd-text-gray);
+    outline: none;
+}
+
+.home-hero__search-input::placeholder {
+    color: var(--dd-text-light);
+}
+
+.home-hero__search-btn {
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    color: var(--dd-text-gray);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ========== C. 빠른 필터 칩 ========== */
+.home-chips {
+    display: flex;
+    gap: 10px;
+    padding: 0 16px;
+    margin-bottom: 16px;
+}
+
+.home-chip {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    padding: 10px 14px;
+    background: var(--dd-bg-white);
+    border: 1px solid var(--dd-border);
+    border-radius: 20px;
+    font-size: 13px;
+    color: var(--dd-text-dark);
+    cursor: pointer;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.home-chip__icon {
+    font-size: 14px;
+}
+
+.home-chip__text {
+    font-weight: 500;
+}
+
+/* ========== D. 프로모션 배너 ========== */
+.home-banner {
+    margin: 0 16px 20px;
+}
+
+.home-banner__content {
+    background: linear-gradient(135deg, #D6EEF8 0%, #E8F4FC 100%);
+    border-radius: 20px;
+    padding: 20px;
+    position: relative;
+    min-height: 160px;
+    overflow: hidden;
+}
+
+.home-banner__illust {
+    position: absolute;
+    right: 10px;
+    top: 10px;
+    width: 100px;
+    height: 90px;
+}
+
+.home-banner__illust img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.home-banner__text {
+    text-align: left;
+    position: relative;
+    z-index: 1;
+}
+
+.home-banner__tag {
+    display: inline-block;
+    font-size: 13px;
+    color: var(--dd-text-gray);
+    margin-bottom: 6px;
+}
+
+.home-banner__title {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dd-text-dark);
+    margin-bottom: 8px;
+}
+
+.home-banner__desc {
+    font-size: 15px;
+    color: #333;
+    line-height: 1.5;
+    margin-bottom: 12px;
+}
+
+.home-banner__btn {
+    position: absolute;
+    z-index: 6;
+    right: 20px;
+    bottom: 20px;
+    padding: 10px 20px;
+    background: var(--dd-yellow);
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dd-text-dark);
+    cursor: pointer;
+}
+
+/* ========== E. 탭 메뉴 ========== */
+.home-tabs {
+    display: flex;
+    position: relative;
+    background: #FFF8EE;
+    border-bottom: 1px solid var(--dd-border);
+}
+
+.home-tabs__btn {
+    flex: 1;
+    padding: 16px 0;
+    background: none;
+    border: none;
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--dd-text-light);
+    cursor: pointer;
+    position: relative;
+    transition: color 0.2s ease;
+}
+
+.home-tabs__btn--active {
+    color: var(--dd-text-dark);
+    font-weight: 600;
+}
+
+.home-tabs__indicator {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 50%;
+    height: 2px;
+    background: var(--dd-text-dark);
+    transition: transform 0.3s ease;
+}
+
+/* ========== F. 진료과 그리드 ========== */
+
+
+.home-tab-panel {
+    display: none;
+    padding: 20px 16px;
+}
+
+.home-tab-panel--active {
+    display: block;
+}
+
+.home-departments {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px 16px;
+}
+
+.home-dept {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: var(--dd-text-dark);
+}
+
+.home-dept__icon {
+    width: 64px;
+    height: 64px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.home-dept__icon--ent { 
+    background: #FFFCF6; 
+    border: 1px solid #EDE2D3;
+}
+.home-dept__icon--internal { 
+    background: #FFFCF6; 
+    border: 1px solid #EDE2D3; 
+}
+.home-dept__icon--pediatric {
+    background: #FFFCF6; 
+    border: 1px solid #EDE2D3; 
+}
+.home-dept__icon--family { 
+    background: #FFFCF6; 
+    border: 1px solid #EDE2D3; 
+}
+.home-dept__icon--eye { 
+    background: #FFFCF6; 
+    border: 1px solid #EDE2D3; 
+}
+.home-dept__icon--pain { 
+    background: #FFFCF6; 
+    border: 1px solid #EDE2D3; 
+}
+
+.home-dept__icon img {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+.home-dept__name {
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--dd-text-dark);
+}
+
+.home-empty {
+    text-align: center;
+    padding: 40px 0;
+    color: var(--dd-text-light);
+    font-size: 14px;
+}
+
+/* ========== G. 추천 카드 ========== */
+.home-recommend {
+    margin: 16px;
+}
+
+.home-recommend__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: linear-gradient(135deg, #5B8DEF 0%, #7B68EE 100%);
+    border-radius: 20px;
+    padding: 24px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.home-recommend__text {
+    position: relative;
+    z-index: 1;
+}
+
+.home-recommend__title {
+    font-size: 22px;
+    font-weight: 700;
+    color: #FFFFFF;
+    margin-bottom: 6px;
+}
+
+.home-recommend__desc {
+    font-size: 16px;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+.home-recommend__illust {
+    width: 100px;
+    height: 100px;
+}
+
+.home-recommend__illust img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* ========== H. 다양한 서비스 ========== */
+.home-services {
+    padding: 0 16px 20px;
+}
+
+.home-services__title {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dd-text-dark);
+    margin-bottom: 16px;
+}
+
+.home-services__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.home-service-card {
+    background: var(--dd-bg-white);
+    border-radius: 16px;
+    padding: 20px 16px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.home-service-card__icon {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+    img{width: 40px;}
+}
+
+
+.home-service-card__title {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--dd-text-dark);
+    margin-bottom: 8px;
+}
+
+.home-service-card__desc {
+    font-size: 12px;
+    color: var(--dd-text-gray);
+    line-height: 1.5;
+}
+
+.home-service-card__desc strong {
+    color: var(--dd-text-dark);
+    font-weight: 600;
+}
+
+.home-service-card__highlight {
+    color: var(--dd-red);
+    font-weight: 700;
+}
+
+/* ========== 하단 스페이서 ========== */
+.home-spacer {
+    height: 80px;
+}
+
+/* ========== I. 하단 탭바 ========== */
+.home-tabbar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 390px;
+    height: 70px;
+    background: var(--dd-bg-white);
+    border-top: 1px solid var(--dd-border);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: env(safe-area-inset-bottom);
+    z-index: 100;
+}
+
+.home-tabbar__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    color: var(--dd-text-light);
+    font-size: 11px;
+    padding: 8px 16px;
+}
+
+.home-tabbar__item--active {
+    color: var(--dd-yellow);
+}
+
+.home-tabbar__item--active svg {
+    fill: var(--dd-yellow);
+    stroke: var(--dd-yellow);
+}
+
+/* ========== 반응형 ========== */
+@media screen and (max-width: 360px) {
+    .home-hero__title {
+        font-size: 16px;
+    }
+    
+    .home-chip {
+        padding: 8px 12px;
+        font-size: 12px;
+    }
+    
+    .home-dept__icon {
+        width: 56px;
+        height: 56px;
+    }
+}

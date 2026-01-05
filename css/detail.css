@@ -1,0 +1,1032 @@
+/* ========================================
+   똑닥 병원 상세페이지 스타일
+   ======================================== */
+
+/* CSS 변수 정의 */
+:root {
+    --dt-yellow: #FFD43A;
+    --dt-yellow-light: #FFF8E1;
+    --dt-blue: #4A90D9;
+    --dt-blue-light: #E3F2FD;
+    --dt-bg: #F5F5F5;
+    --dt-bg-white: #FFFFFF;
+    --dt-text-dark: #222222;
+    --dt-text-gray: #666666;
+    --dt-text-light: #999999;
+    --dt-border: #EEEEEE;
+    --dt-card-bg: #F9F9F7;
+}
+
+/* 기본 리셋 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+    background: var(--dt-bg);
+    color: var(--dt-text-dark);
+    -webkit-font-smoothing: antialiased;
+}
+
+/* 모달 오픈 시 바디 스크롤 잠금 */
+body.is-modal-open {
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+}
+
+/* ========== 상세 컨테이너 ========== */
+.detail {
+    max-width: 390px;
+    margin: 0 auto;
+    background: var(--dt-bg-white);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* ========== A. 상단 앱바 ========== */
+.detail-header {
+    background: #FFF8EE;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+}
+
+.detail-header__top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 50px;
+    padding: 0 16px;
+}
+
+.detail-header__logo {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.detail-header__logo-icon {
+    color: var(--dt-yellow);
+    font-size: 16px;
+}
+
+.detail-header__logo-text {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dt-text-dark);
+}
+
+.detail-header__icons {
+    display: flex;
+    gap: 4px;
+}
+
+.detail-header__icon {
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    color: var(--dt-text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detail-header__title-row {
+    display: flex;
+    align-items: center;
+    height: 44px;
+    padding: 0 8px;
+}
+
+.detail-header__back {
+    background: none;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    color: var(--dt-text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.detail-header__page-title {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--dt-text-dark);
+}
+
+/* ========== B. 상단 병원 대표 이미지 ========== */
+.detail-cover {
+    margin: 0 5px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.detail-cover img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ========== C. 병원 상태/기본 정보 ========== */
+.detail-info {
+    padding: 0 16px 16px;
+    background: #FFF8EE;
+}
+
+.detail-info__status {
+    display: inline-block;
+    padding: 4px 10px;
+    background: var(--dt-blue-light);
+    color: var(--dt-blue);
+    font-size: 12px;
+    font-weight: 600;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+.detail-info__name {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--dt-text-dark);
+    margin-bottom: 10px;
+}
+
+.detail-info__row {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--dt-text-gray);
+    margin-bottom: 6px;
+}
+
+.detail-info__row svg {
+    color: var(--dt-text-light);
+    flex-shrink: 0;
+}
+
+/* ========== D. 진료 태그 칩 ========== */
+.detail-tags {
+    background: #FFF8EE;
+    display: flex;
+    gap: 8px;
+    padding: 0 16px 16px;
+    flex-wrap: wrap;
+}
+
+.detail-tag {
+    display: inline-block;
+    padding: 6px 14px;
+    background: var(--dt-bg-white);
+    border: 1px solid var(--dt-border);
+    border-radius: 16px;
+    font-size: 13px;
+    color: var(--dt-text-dark);
+}
+
+/* ========== E. 대기/접수 정보 카드 ========== */
+.detail-status-cards {
+    display: flex;
+    gap: 12px;
+    padding: 0 16px 20px;
+    background: #FFF8EE;
+}
+
+.detail-status-card {
+    flex: 1;
+    background: #ffffff;
+    border: 1px solid #EDE2D3;
+    border-radius: 16px;
+    padding: 16px;
+    text-align: center;
+}
+
+.detail-status-card__icon {
+    width: 36px;
+    height: 36px;
+    margin: 0 auto 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--dt-text-gray);
+}
+
+.detail-status-card__label {
+    display: block;
+    font-size: 12px;
+    color: var(--dt-text-gray);
+    margin-bottom: 4px;
+}
+
+.detail-status-card__value {
+    display: block;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--dt-text-dark);
+    line-height: 1.2;
+}
+
+.detail-status-card__value small {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.detail-status-card__value-text {
+    display: block;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--dt-text-dark);
+    margin-bottom: 4px;
+}
+
+.detail-status-card__sub {
+    display: block;
+    font-size: 11px;
+    color: var(--dt-text-light);
+    margin-top: 4px;
+}
+
+/* ========== F, G. 섹션 공통 ========== */
+.detail-section {
+    padding: 20px 16px;
+    border-top: 8px solid var(--dt-bg);
+}
+
+.detail-section--location {
+    border-top: 8px solid var(--dt-bg);
+}
+
+.detail-section__header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.detail-section__title {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dt-text-dark);
+    margin-bottom: 12px;
+}
+
+.detail-section__header .detail-section__title {
+    margin-bottom: 0;
+}
+
+.detail-chips {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.detail-chip {
+    display: inline-block;
+    padding: 8px 16px;
+    background: var(--dt-bg);
+    border-radius: 20px;
+    font-size: 13px;
+    color: var(--dt-text-dark);
+}
+
+/* ========== H. 위치정보 ========== */
+.detail-location {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.detail-location__address {
+    font-size: 14px;
+    color: var(--dt-text-dark);
+}
+
+.detail-location__copy {
+    padding: 6px 12px;
+    background: var(--dt-bg-white);
+    border: 1px solid var(--dt-border);
+    border-radius: 16px;
+    font-size: 12px;
+    color: var(--dt-text-gray);
+    cursor: pointer;
+}
+
+.detail-map {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.detail-map img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+}
+
+/* ========== I. 주차정보 ========== */
+.detail-parking__main {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dt-text-dark);
+    margin-bottom: 4px;
+}
+
+.detail-parking__sub {
+    font-size: 13px;
+    color: var(--dt-text-gray);
+}
+
+/* ========== J. 리뷰 요약 ========== */
+.detail-review-summary {
+    padding: 20px 16px;
+    border-top: 8px solid var(--dt-bg);
+}
+
+.detail-review-summary__header {
+    margin-bottom: 8px;
+}
+
+.detail-review-summary__count {
+    font-size: 15px;
+    color: var(--dt-text-dark);
+}
+
+.detail-review-summary__count strong {
+    font-weight: 700;
+}
+
+.detail-review-summary__recommend {
+    font-size: 14px;
+    color: var(--dt-text-dark);
+    margin-bottom: 20px;
+}
+
+.detail-review-summary__recommend strong {
+    color: var(--dt-yellow);
+    font-weight: 700;
+}
+
+.detail-review-summary__content {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background: var(--dt-bg);
+    border-radius: 16px;
+    margin-bottom: 20px;
+}
+
+.detail-review-summary__left {
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.detail-review-summary__score {
+    display: block;
+    font-size: 36px;
+    font-weight: 700;
+    color: var(--dt-text-dark);
+    line-height: 1;
+    margin-bottom: 6px;
+}
+
+.detail-review-summary__stars {
+    display: flex;
+    gap: 2px;
+    justify-content: center;
+}
+
+.detail-review-summary__stars .star {
+    font-size: 14px;
+    color: #DDD;
+}
+
+.detail-review-summary__stars .star.filled {
+    color: var(--dt-yellow);
+}
+
+.detail-review-summary__stars .star.half {
+    color: var(--dt-yellow);
+    opacity: 0.5;
+}
+
+.detail-review-summary__right {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.detail-review-bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.detail-review-bar__label {
+    font-size: 11px;
+    color: var(--dt-text-light);
+    width: 45px;
+    flex-shrink: 0;
+}
+
+.detail-review-bar__track {
+    flex: 1;
+    height: 6px;
+    background: #E8E8E8;
+    border-radius: 3px;
+    overflow: hidden;
+}
+
+.detail-review-bar__fill {
+    height: 100%;
+    background: var(--dt-yellow);
+    border-radius: 3px;
+}
+
+/* 항목별 만족도 */
+.detail-review-stats {
+    border-top: 1px solid var(--dt-border);
+    padding-top: 16px;
+}
+
+.detail-review-stat {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px dotted var(--dt-border);
+}
+
+.detail-review-stat:last-child {
+    border-bottom: none;
+}
+
+.detail-review-stat__label {
+    font-size: 13px;
+    color: var(--dt-text-dark);
+    width: 60px;
+    flex-shrink: 0;
+}
+
+.detail-review-stat__value {
+    flex: 1;
+    font-size: 13px;
+    color: var(--dt-text-gray);
+}
+
+.detail-review-stat__percent {
+    font-size: 13px;
+    color: var(--dt-text-gray);
+    text-align: right;
+}
+
+.detail-review-stat__percent strong {
+    color: var(--dt-text-dark);
+    font-weight: 600;
+}
+
+/* ========== K. 리뷰 리스트 ========== */
+.detail-reviews {
+    padding: 0 16px;
+}
+
+.detail-review {
+    padding: 20px 0;
+    border-bottom: 1px solid var(--dt-border);
+}
+
+.detail-review:last-child {
+    border-bottom: none;
+}
+
+.detail-review__header {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+}
+
+.detail-review__stars {
+    font-size: 12px;
+    color: var(--dt-yellow);
+    letter-spacing: 1px;
+}
+
+.detail-review__score {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dt-text-dark);
+}
+
+.detail-review__user {
+    font-size: 13px;
+    color: var(--dt-text-gray);
+    margin-bottom: 10px;
+}
+
+.detail-review__tags {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-bottom: 10px;
+}
+
+.detail-review__tag {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 11px;
+}
+
+.detail-review__tag--result {
+    background: #E3F2FD;
+    color: #1976D2;
+}
+
+.detail-review__tag--good {
+    background: #E8F5E9;
+    color: #388E3C;
+}
+
+.detail-review__tag--service {
+    background: #FFF3E0;
+    color: #F57C00;
+}
+
+.detail-review__tag--kind {
+    background: #FCE4EC;
+    color: #C2185B;
+}
+
+.detail-review__tag--equip {
+    background: #F3E5F5;
+    color: #7B1FA2;
+}
+
+.detail-review__tag--nice {
+    background: #E0F7FA;
+    color: #00838F;
+}
+
+.detail-review__text {
+    font-size: 14px;
+    color: var(--dt-text-dark);
+    line-height: 1.5;
+}
+
+/* ========== 하단 스페이서 ========== */
+.detail-spacer {
+    height: 140px;
+}
+
+/* ========== 하단 고정 CTA 바 ========== */
+.detail-cta {
+    position: fixed;
+    bottom: 70px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 390px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    background: var(--dt-bg-white);
+    border-top: 1px solid var(--dt-border);
+    z-index: 100;
+}
+
+.detail-cta__icon-btn {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid var(--dt-border);
+    background: var(--dt-bg-white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    color: var(--dt-text-gray);
+    flex-shrink: 0;
+}
+
+.detail-cta__btn {
+    flex: 1;
+    height: 48px;
+    background: var(--dt-yellow);
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dt-text-dark);
+    cursor: pointer;
+}
+
+/* ========== 하단 고정 탭바 ========== */
+.detail-tabbar {
+    position: fixed;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    max-width: 390px;
+    height: 70px;
+    background: var(--dt-bg-white);
+    border-top: 1px solid var(--dt-border);
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-bottom: env(safe-area-inset-bottom);
+    z-index: 100;
+}
+
+.detail-tabbar__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    text-decoration: none;
+    color: var(--dt-text-light);
+    font-size: 11px;
+    padding: 8px 16px;
+}
+
+.detail-tabbar__item--active {
+    color: var(--dt-yellow);
+}
+
+.detail-tabbar__item--active svg {
+    fill: var(--dt-yellow);
+    stroke: var(--dt-yellow);
+}
+
+/* ========================================
+   예약 모달 스타일
+   ======================================== */
+
+/* 모달 오버레이 */
+.reserve-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.35);
+    z-index: 200;
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px 16px 20px;
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity 0.2s ease, visibility 0.2s ease;
+}
+
+.reserve-modal-overlay.is-active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* 모달 컨테이너 */
+.reserve-modal {
+    width: 100%;
+    max-width: 358px;
+    max-height: calc(100vh - 60px);
+    background: var(--dt-bg-white);
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    transform: translateY(20px);
+    transition: transform 0.2s ease;
+}
+
+.reserve-modal-overlay.is-active .reserve-modal {
+    transform: translateY(0);
+}
+
+/* 모달 스텝 */
+.reserve-modal__step {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    max-height: calc(100vh - 60px);
+}
+
+/* 모달 헤더 */
+.reserve-modal__header {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    border-bottom: 1px solid var(--dt-border);
+    flex-shrink: 0;
+}
+
+.reserve-modal__back {
+    background: none;
+    border: none;
+    padding: 4px;
+    cursor: pointer;
+    color: var(--dt-text-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 8px;
+}
+
+.reserve-modal__title {
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--dt-text-dark);
+}
+
+/* 모달 콘텐츠 */
+.reserve-modal__content {
+    flex: 1;
+    overflow-y: auto;
+    padding: 24px 20px;
+}
+
+.reserve-modal__intro {
+    text-align: center;
+    margin-bottom: 28px;
+}
+
+.reserve-modal__heading {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--dt-text-dark);
+    margin-bottom: 8px;
+}
+
+.reserve-modal__desc {
+    font-size: 13px;
+    color: var(--dt-text-gray);
+    line-height: 1.5;
+}
+
+/* 모달 푸터 */
+.reserve-modal__footer {
+    padding: 16px 20px 24px;
+    flex-shrink: 0;
+}
+
+.reserve-modal__btn {
+    width: 100%;
+    height: 52px;
+    background: var(--dt-yellow);
+    border: none;
+    border-radius: 14px;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dt-text-dark);
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.reserve-modal__btn--disabled {
+    background: #E8E8E8;
+    color: var(--dt-text-light);
+    cursor: not-allowed;
+}
+
+/* ========== 캘린더 스타일 ========== */
+.reserve-calendar {
+    margin-bottom: 20px;
+}
+
+.reserve-calendar__month {
+    text-align: center;
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--dt-text-dark);
+    margin-bottom: 20px;
+}
+
+.reserve-calendar__weekdays {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+    margin-bottom: 12px;
+}
+
+.weekday {
+    text-align: center;
+    font-size: 13px;
+    font-weight: 500;
+    color: var(--dt-text-gray);
+    padding: 8px 0;
+}
+
+.weekday--sun {
+    color: var(--dt-blue);
+}
+
+.weekday--sat {
+    color: var(--dt-blue);
+}
+
+.reserve-calendar__days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 4px;
+}
+
+.calendar-day {
+    aspect-ratio: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+    color: var(--dt-text-dark);
+    background: none;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    position: relative;
+}
+
+.calendar-day:hover:not(.calendar-day--disabled):not(.calendar-day--other) {
+    background: var(--dt-yellow-light);
+}
+
+.calendar-day--sun {
+    color: var(--dt-blue);
+}
+
+.calendar-day--sat {
+    color: var(--dt-blue);
+}
+
+.calendar-day--other {
+    color: #D0D0D0;
+    cursor: default;
+}
+
+.calendar-day--disabled {
+    color: #D0D0D0;
+    cursor: not-allowed;
+}
+
+.calendar-day--selected {
+    background: var(--dt-yellow);
+    color: var(--dt-text-dark);
+    font-weight: 600;
+}
+
+.calendar-day--today {
+    font-weight: 700;
+}
+
+.calendar-day--today::after {
+    content: '';
+    position: absolute;
+    bottom: 4px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 4px;
+    height: 4px;
+    background: var(--dt-yellow);
+    border-radius: 50%;
+}
+
+.calendar-day--selected.calendar-day--today::after {
+    background: var(--dt-text-dark);
+}
+
+/* ========== 시간 선택 스타일 ========== */
+.reserve-time-section {
+    margin-bottom: 24px;
+}
+
+.reserve-time-section__title {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--dt-text-dark);
+    margin-bottom: 12px;
+}
+
+.reserve-time-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+
+.reserve-time-chip {
+    height: 44px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #FDF8EE;
+    border: 1px solid #EDE5D8;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--dt-text-dark);
+    cursor: pointer;
+    transition: all 0.15s ease;
+}
+
+.reserve-time-chip:hover:not(.reserve-time-chip--disabled) {
+    background: var(--dt-yellow-light);
+    border-color: var(--dt-yellow);
+}
+
+.reserve-time-chip--selected {
+    background: var(--dt-yellow);
+    border-color: var(--dt-yellow);
+    font-weight: 600;
+}
+
+.reserve-time-chip--disabled {
+    background: #F5F5F5;
+    border-color: #E8E8E8;
+    color: #CCCCCC;
+    cursor: not-allowed;
+}
+
+/* ========== 안내 박스 스타일 ========== */
+.reserve-notice {
+    display: flex;
+    gap: 12px;
+    padding: 16px;
+    background: #E8F4FD;
+    border-radius: 12px;
+    margin-top: 8px;
+}
+
+.reserve-notice__icon {
+    flex-shrink: 0;
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.reserve-notice__content {
+    flex: 1;
+}
+
+.reserve-notice__title {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dt-text-dark);
+    margin-bottom: 8px;
+}
+
+.reserve-notice__list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.reserve-notice__list li {
+    position: relative;
+    padding-left: 12px;
+    font-size: 12px;
+    color: var(--dt-text-gray);
+    line-height: 1.6;
+}
+
+.reserve-notice__list li::before {
+    content: '•';
+    position: absolute;
+    left: 0;
+    color: var(--dt-text-gray);
+}
+
+/* ========== 반응형 ========== */
+@media screen and (max-width: 360px) {
+    .detail-info__name {
+        font-size: 18px;
+    }
+    
+    .detail-status-card__value {
+        font-size: 24px;
+    }
+    
+    .detail-review-summary__score {
+        font-size: 30px;
+    }
+    
+    .reserve-modal__heading {
+        font-size: 16px;
+    }
+    
+    .reserve-time-chip {
+        height: 40px;
+        font-size: 13px;
+    }
+}
